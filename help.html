@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Setup Help · ERLC Automations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Rubik:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.steps{list-style:none;margin:32px 0;padding:0;counter-reset:step;display:grid;gap:20px;text-align:left}
+.step{counter-increment:step;border:1px solid rgba(128,128,128,.3);border-radius:14px;padding:24px;background:rgba(128,128,128,.07)}
+.step h2{margin:0 0 10px;font-size:1.25rem}
+.step h2::before{content:counter(step) ". "}
+.step p{margin:8px 0;line-height:1.6}
+.step a,.note a{color:inherit;text-decoration:underline}
+.step img{display:block;max-width:100%;height:auto;margin:16px auto 0;border-radius:10px}
+.step code{padding:2px 6px;border-radius:5px;background:rgba(128,128,128,.22)}
+.note{border-left:4px solid #f0a020;padding:12px 16px;margin:24px 0;text-align:left;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+<header class="topbar">
+<a class="logo" href="index.html" aria-label="Back to main page"><img src="logo.png" alt="ERLC Automations"></a>
+<div class="topbar-buttons">
+<a class="top-btn" href="help.html">Help</a>
+<a class="top-btn" href="https://discord.com/oauth2/authorize?client_id=1568043278316740689&amp;permissions=274881170433&amp;integration_type=0&amp;scope=bot+applications.commands" target="_blank" rel="noopener">Add The Bot</a>
+<a class="top-btn" href="https://discord.gg/JedewyqNKM" target="_blank" rel="noopener">Join Our Discord</a>
+</div>
+</header>
+<main class="wrap">
+<header>
+<p class="eyebrow">HELP</p>
+<h1>Setup <em class="glow">Guide</em></h1>
+<p class="lead">Connect your ER:LC private server to ERLC Automations using your server API key.</p>
+</header>
+<p class="note"><strong>Keep your API key private.</strong> It gives Co-Owner level access to your private server. Never post it in a chat or show it in a screenshot. If it leaks, regenerate it in the same in-game menu.</p>
+<ol class="steps">
+<li class="step">
+<h2>Add the bot to your Discord server</h2>
+<p><a href="https://discord.com/oauth2/authorize?client_id=1568043278316740689&amp;permissions=274881170433&amp;integration_type=0&amp;scope=bot+applications.commands" target="_blank" rel="noopener">Add ERLC Automations</a>, pick your server, and approve the permissions.</p>
+</li>
+<li class="step">
+<h2>Copy your API key in ER:LC</h2>
+<p>Join your private server, open its settings, and scroll down to <strong>ER:LC API</strong>. Use the <strong>API Key</strong> option to get your key, then copy the whole thing.</p>
+<img src="help-ingame-api-key.png" width="956" height="527" alt="ER:LC private server settings showing the API Key field under ER:LC API">
+</li>
+<li class="step">
+<h2>Paste the key into the bot</h2>
+<p>In your Discord server, run <code>/setup</code>. In the <strong>Connect your ER:LC server</strong> window, paste your key into <strong>Server API key</strong> and press <strong>Submit</strong>.</p>
+<p>Discord shows its "do not share sensitive information" warning on bot forms. Check that the form says it goes to <strong>ERLC Automations</strong> before you submit.</p>
+<img src="help-discord-connect.png" width="501" height="340" alt="Discord window titled Connect your ER:LC server with a Server API key box and a Submit button">
+</li>
+<li class="step">
+<h2>Authorize the app</h2>
+<p>The bot then gives you an authorization link. Open it and approve ERLC Automations for your server, so the bot can send commands to it.</p>
+</li>
+</ol>
+<p class="note">Key not accepted? Copy it again and check that nothing is cut off and there are no extra spaces. If you have regenerated the key, use the new one. Still stuck? <a href="https://discord.gg/JedewyqNKM" target="_blank" rel="noopener">Ask in our Discord</a> without posting your key.</p>
+<footer><a href="index.html">← Back to main page</a><br>Independent community tool; not affiliated with or endorsed by Roblox or the creators of ER:LC.</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
